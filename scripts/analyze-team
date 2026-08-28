@@ -1,0 +1,18 @@
+#!/bin/sh
+set -eu
+
+script_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+project_dir=$(dirname -- "$script_dir")
+cd "$project_dir"
+
+if [ -x "$project_dir/.venv/bin/python" ]; then
+    exec env PYTHONPATH="$project_dir/src" \
+        "$project_dir/.venv/bin/python" -m dota2_team_analyzer "$@"
+fi
+
+if command -v uv >/dev/null 2>&1; then
+    exec uv run --frozen python -m dota2_team_analyzer "$@"
+fi
+
+echo "Python environment is missing. Install uv, then run: uv sync --all-extras" >&2
+exit 1

@@ -1,0 +1,22 @@
+{
+  "data": {
+    "match": {
+      "id": 8963782534,
+      "didRadiantWin": false,
+      "durationSeconds": 4245,
+      "startDateTime": 1787601610,
+      "players": [
+        {"steamAccountId": 108180993, "heroId": 36, "isRadiant": true, "isVictory": false, "position": "POSITION_2", "lane": "MID_LANE", "kills": 11, "deaths": 6, "assists": 12, "steamAccount": {"id": 108180993, "name": "m19Maksimus"}},
+        {"steamAccountId": 125093019, "heroId": 138, "isRadiant": true, "isVictory": false, "position": "POSITION_1", "lane": "SAFE_LANE", "kills": 15, "deaths": 6, "assists": 11, "steamAccount": {"id": 125093019, "name": "Котлетка)"}},
+        {"steamAccountId": 1549509888, "heroId": 105, "isRadiant": true, "isVictory": false, "position": "POSITION_3", "lane": "OFF_LANE", "kills": 11, "deaths": 11, "assists": 24, "steamAccount": {"id": 1549509888, "name": "ɔsono"}},
+        {"steamAccountId": 375022950, "heroId": 128, "isRadiant": true, "isVictory": false, "position": "POSITION_4", "lane": "OFF_LANE", "kills": 3, "deaths": 13, "assists": 27, "steamAccount": {"id": 375022950, "name": "сало бутербродно"}},
+        {"steamAccountId": 113303995, "heroId": 83, "isRadiant": true, "isVictory": false, "position": "POSITION_5", "lane": "SAFE_LANE", "kills": 5, "deaths": 13, "assists": 20, "steamAccount": {"id": 113303995, "name": "DA MAN Я ЖИВОЙ"}},
+        {"steamAccountId": 315423863, "heroId": 27, "isRadiant": false, "isVictory": true, "position": "POSITION_4", "lane": "OFF_LANE", "kills": 2, "deaths": 11, "assists": 31, "steamAccount": {"id": 315423863, "name": "Сникерс"}},
+        {"steamAccountId": 63395363, "heroId": 96, "isRadiant": false, "isVictory": true, "position": "POSITION_3", "lane": "OFF_LANE", "kills": 5, "deaths": 5, "assists": 18, "steamAccount": {"id": 63395363, "name": "IGOR GOYDA"}},
+        {"steamAccountId": 67339572, "heroId": 75, "isRadiant": false, "isVictory": true, "position": "POSITION_5", "lane": "SAFE_LANE", "kills": 4, "deaths": 16, "assists": 24, "steamAccount": {"id": 67339572, "name": "Руководитель"}},
+        {"steamAccountId": 89403458, "heroId": 101, "isRadiant": false, "isVictory": true, "position": "POSITION_2", "lane": "MID_LANE", "kills": 25, "deaths": 6, "assists": 18, "steamAccount": {"id": 89403458, "name": "BDSM"}},
+        {"steamAccountId": 66985951, "heroId": 54, "isRadiant": false, "isVictory": true, "position": "POSITION_1", "lane": "SAFE_LANE", "kills": 12, "deaths": 7, "assists": 18, "steamAccount": {"id": 66985951, "name": "Тренер"}}
+      ]
+    }
+  }
+}
